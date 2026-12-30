@@ -282,3 +282,7 @@ It is VERY Alpha at the moment but more is coming. Drop me a line or raise an is
 
 Regards
 Ramon
+
+---
+
+If this project is useful to you, you can [buy me a coffee](https://buymeacoffee.com/rbuckland).
